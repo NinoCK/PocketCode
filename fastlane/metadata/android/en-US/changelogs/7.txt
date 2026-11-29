@@ -1,0 +1,2 @@
+- New app icon: an outlined pocket with a stitch line, the same design as the other Pocket apps
+- The themed icon (Android 13+) and the notification icon match it

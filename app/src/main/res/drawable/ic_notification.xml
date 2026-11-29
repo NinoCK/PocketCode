@@ -3,9 +3,10 @@
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
-    <!-- Monochrome silhouette for notification small icons: the PocketCode mark in outline, scaled from the 108 launcher grid. -->
+    <!-- Monochrome silhouette for notification small icons: the PocketCode mark (pocket, stitch line and </>), scaled from the 108 launcher grid. -->
     <group android:scaleX="0.48" android:scaleY="0.48" android:translateX="-13.92" android:translateY="-14.06">
         <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.4" android:strokeLineJoin="round" android:pathData="M38,32 H70 A5,5 0 0 1 75,37 V60.5 Q75,64.3 71.8,66.2 L56.6,75.1 Q54,76.6 51.4,75.1 L36.2,66.2 Q33,64.3 33,60.5 V37 A5,5 0 0 1 38,32 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M37.3,37.8h2.6v1.6h-2.6z M41.7,37.8h2.6v1.6h-2.6z M46.1,37.8h2.6v1.6h-2.6z M50.5,37.8h2.6v1.6h-2.6z M54.9,37.8h2.6v1.6h-2.6z M59.3,37.8h2.6v1.6h-2.6z M63.7,37.8h2.6v1.6h-2.6z M68.1,37.8h2.6v1.6h-2.6z" />
         <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M47,50 L42,55.5 L47,61 M61,50 L66,55.5 L61,61 M56.2,48.5 L51.8,62.5" />
     </group>
 </vector>
